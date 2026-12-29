@@ -2,6 +2,12 @@
 
 A single Windhawk switch for the Windows 11 Start menu and taskbar. Both surfaces use a violet tint with light background blur. Pinned apps have rounded tiles with separate hover and pressed states.
 
+## Design previews
+
+![Start menu with violet glass tiles](start-preview.png)
+
+![Violet glass taskbar](taskbar-preview.png)
+
 ## Install from source
 
 1. Download [purple-glass-start.wh.cpp](purple-glass-start.wh.cpp) using the raw file button. Review the source before compiling it.
